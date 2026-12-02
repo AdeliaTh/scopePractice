@@ -1,5 +1,5 @@
 //Global scope
-var numOfDrinks = 5;
+/*var numOfDrinks = 5;
 
 var drinks = function () {
     var tea = 6 + numOfDrinks;
@@ -10,5 +10,12 @@ drinks ();
 if (numOfDrinks === 5) {
     var soda = "lemon-lime";
     console.log(soda);
-}
+}*/
 
+//Function scope
+var drinks = function () {
+    var tea = 6 + numOfDrinks;
+    console.log(tea);
+};
+
+console.log(tea);
