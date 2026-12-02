@@ -1,0 +1,14 @@
+//Global scope
+var numOfDrinks = 5;
+
+var drinks = function () {
+    var tea = 6 + numOfDrinks;
+    console.log(tea);
+};
+drinks ();
+
+if (numOfDrinks === 5) {
+    var soda = "lemon-lime";
+    console.log(soda);
+}
+
