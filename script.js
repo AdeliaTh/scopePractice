@@ -13,9 +13,15 @@ if (numOfDrinks === 5) {
 }*/
 
 //Function scope
-var drinks = function () {
+/*var drinks = function () {
     var tea = 6 + numOfDrinks;
     console.log(tea);
 };
 
-console.log(tea);
+console.log(tea);*/
+
+//Block scope
+if (numOfDrinks === 5) {
+    var soda = "lemon-lime";
+    console.log(soda);
+}
