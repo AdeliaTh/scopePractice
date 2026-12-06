@@ -21,7 +21,12 @@ if (numOfDrinks === 5) {
 console.log(tea);*/
 
 //Block scope
+var numOfDrinks = 5;
+
 if (numOfDrinks === 5) {
     var soda = "lemon-lime";
     console.log(soda);
 }
+
+soda = "cola";
+console.log(soda);
