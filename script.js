@@ -21,7 +21,7 @@ if (numOfDrinks === 5) {
 console.log(tea);*/
 
 //Block scope
-var numOfDrinks = 5;
+/*var numOfDrinks = 5;
 
 if (numOfDrinks === 5) {
     var soda = "lemon-lime";
@@ -29,4 +29,35 @@ if (numOfDrinks === 5) {
 }
 
 soda = "cola";
-console.log(soda);
+console.log(soda);*/
+
+//Let within block scope
+/*var numOfDrinks = 5;
+
+if (numOfDrinks === 5) {
+    let soda = "lemon-lime";
+    console.log(soda);
+}
+
+//soda = "cola";
+console.log(soda);*/
+
+/*var numOfDrinks = 5;
+
+if (numOfDrinks === 5) {
+    let soda = "lemon-lime";
+    console.log(soda);
+}
+
+//soda = "cola";
+console.log(soda);*/
+
+//Const
+const numOfDrinks = 5;
+
+const drinks = function () {
+    const tea = 6 + numOfDrinks;
+    console.log(tea);
+};
+
+drinks();
